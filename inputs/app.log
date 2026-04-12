@@ -1,0 +1,25 @@
+2024-02-10 09:00:00 INFO  deploy version=v2.4.0 environment=production
+2024-02-10 09:01:00 INFO  Server started on port 8000
+
+2024-02-10 10:05:12 ERROR TypeError: unhashable type: 'dict'
+Traceback (most recent call last):
+  File "payment_processor.py", line 22, in process_checkout
+    return self.apply_discount(cart_total, discount_code)
+  File "payment_processor.py", line 12, in apply_discount
+    discount_obj = _fetch_discount_from_db(discount_code)
+TypeError: unhashable type: 'dict'
+
+2024-02-10 10:05:12 ERROR checkout failed for session_id=xyz789 discount={'code': 'SAVE10'}
+
+2024-02-10 10:18:47 ERROR TypeError: unhashable type: 'dict'
+Traceback (most recent call last):
+  File "payment_processor.py", line 22, in process_checkout
+    return self.apply_discount(cart_total, discount_code)
+  File "payment_processor.py", line 12, in apply_discount
+    discount_obj = _fetch_discount_from_db(discount_code)
+TypeError: unhashable type: 'dict'
+
+2024-02-10 10:18:47 ERROR checkout failed for session_id=uvw123 discount={'code': 'SAVE20'}
+
+2024-02-10 10:30:00 WARNING malformed session data detected in multiple requests
+2024-02-10 11:00:00 INFO  processed 920 successful checkouts

@@ -1,0 +1,241 @@
+[2026-04-10 18:34:38] [Orchestrator] Pipeline started
+[2026-04-10 18:34:38] [TriageAgent] Starting triage of bug report
+[2026-04-10 18:46:57] [Orchestrator] Pipeline started
+[2026-04-10 18:46:57] [TriageAgent] Starting triage of bug report
+[2026-04-10 18:49:11] [Orchestrator] Pipeline started
+[2026-04-10 18:49:11] [TriageAgent] Starting triage of bug report
+[2026-04-10 18:49:11] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=904 chars read
+[2026-04-10 18:50:57] [Orchestrator] Pipeline started
+[2026-04-10 18:50:57] [TriageAgent] Starting triage of bug report
+[2026-04-10 18:50:57] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=904 chars read
+[2026-04-10 18:52:15] [Orchestrator] Pipeline started
+[2026-04-10 18:52:15] [TriageAgent] Starting triage of bug report
+[2026-04-10 18:52:15] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=904 chars read
+[2026-04-10 18:52:16] [TriageAgent] TOOL=call_llm ARGS=triage_prompt RESULT=response received
+[2026-04-10 18:52:16] [TriageAgent] Severity=high Components=['Checkout process']
+[2026-04-10 18:52:16] [LogAnalystAgent] Starting log analysis
+[2026-04-10 18:52:16] [LogAnalystAgent] TOOL=read_file ARGS=inputs/app.log RESULT=974 chars read
+[2026-04-10 18:52:16] [LogAnalystAgent] TOOL=extract_stack_traces ARGS=log_text RESULT=2 traces found
+[2026-04-10 18:52:16] [LogAnalystAgent] TOOL=extract_error_lines ARGS=log_text RESULT=4 error lines
+[2026-04-10 18:52:16] [LogAnalystAgent] TOOL=extract_warning_lines ARGS=log_text RESULT=1 warning lines
+[2026-04-10 18:52:16] [LogAnalystAgent] TOOL=grep_pattern ARGS=AttributeError RESULT=5 hits
+[2026-04-10 18:52:16] [LogAnalystAgent] TOOL=grep_pattern ARGS=deploy/version RESULT=1 hits
+[2026-04-10 18:52:17] [LogAnalystAgent] TOOL=call_llm ARGS=log_analysis_prompt RESULT=response received
+[2026-04-10 18:52:17] [LogAnalystAgent] Found 1 traces, 3 key evidence lines
+[2026-04-10 18:52:17] [ContextBuilder] Building source code context
+[2026-04-10 18:52:17] [ContextBuilder] TOOL=read_file ARGS=inputs/payment_processor.py RESULT=729 chars read
+[2026-04-10 18:52:17] [ContextBuilder] TOOL=grep_pattern ARGS=discount RESULT=8 references
+[2026-04-10 18:52:17] [ContextBuilder] TOOL=grep_pattern ARGS=None/.get( RESULT=2 references
+[2026-04-10 18:52:48] [ContextBuilder] TOOL=call_llm ARGS=context_prompt RESULT=response received
+[2026-04-12 15:44:55] [Orchestrator] Pipeline started
+[2026-04-12 15:44:55] [TriageAgent] Starting triage of bug report
+[2026-04-12 15:44:55] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=904 chars read
+[2026-04-12 15:44:56] [TriageAgent] TOOL=call_llm ARGS=triage_prompt RESULT=response received
+[2026-04-12 15:44:56] [TriageAgent] Severity=high Components=['Discount code validation logic', 'Checkout functionality']
+[2026-04-12 15:44:56] [LogAnalystAgent] Starting log analysis
+[2026-04-12 15:44:56] [LogAnalystAgent] TOOL=read_file ARGS=inputs/app.log RESULT=974 chars read
+[2026-04-12 15:44:56] [LogAnalystAgent] TOOL=extract_stack_traces ARGS=log_text RESULT=2 traces found
+[2026-04-12 15:44:56] [LogAnalystAgent] TOOL=extract_error_lines ARGS=log_text RESULT=4 error lines
+[2026-04-12 15:44:56] [LogAnalystAgent] TOOL=extract_warning_lines ARGS=log_text RESULT=1 warning lines
+[2026-04-12 15:44:56] [LogAnalystAgent] TOOL=grep_pattern ARGS=AttributeError RESULT=5 hits
+[2026-04-12 15:44:56] [LogAnalystAgent] TOOL=grep_pattern ARGS=deploy/version RESULT=1 hits
+[2026-04-12 15:44:57] [LogAnalystAgent] TOOL=call_llm ARGS=log_analysis_prompt RESULT=response received
+[2026-04-12 16:06:00] [Orchestrator] Pipeline started
+[2026-04-12 16:06:00] [TriageAgent] Starting triage of bug report
+[2026-04-12 16:06:00] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=904 chars read
+[2026-04-12 16:06:01] [TriageAgent] TOOL=call_llm ARGS=triage_prompt RESULT=response received
+[2026-04-12 16:06:01] [TriageAgent] Severity=high Components=['Checkout process', 'Discount code validation and lookup']
+[2026-04-12 16:06:01] [LogAnalystAgent] Starting log analysis
+[2026-04-12 16:06:01] [LogAnalystAgent] TOOL=read_file ARGS=inputs/app.log RESULT=974 chars read
+[2026-04-12 16:06:01] [LogAnalystAgent] TOOL=extract_stack_traces ARGS=log_text RESULT=2 traces found
+[2026-04-12 16:06:01] [LogAnalystAgent] TOOL=extract_error_lines ARGS=log_text RESULT=4 error lines
+[2026-04-12 16:06:01] [LogAnalystAgent] TOOL=extract_warning_lines ARGS=log_text RESULT=1 warning lines
+[2026-04-12 16:06:01] [LogAnalystAgent] TOOL=grep_pattern ARGS=AttributeError RESULT=5 hits
+[2026-04-12 16:06:01] [LogAnalystAgent] TOOL=grep_pattern ARGS=deploy/version RESULT=1 hits
+[2026-04-12 16:06:04] [LogAnalystAgent] TOOL=call_llm ARGS=log_analysis_prompt RESULT=response received
+[2026-04-12 16:15:39] [Orchestrator] Pipeline started
+[2026-04-12 16:15:39] [TriageAgent] Starting triage of bug report
+[2026-04-12 16:15:39] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=904 chars read
+[2026-04-12 16:15:41] [TriageAgent] TOOL=call_llm ARGS=triage_prompt RESULT=response received
+[2026-04-12 16:25:37] [Orchestrator] Pipeline started
+[2026-04-12 16:25:37] [TriageAgent] Starting triage of bug report
+[2026-04-12 16:25:37] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=904 chars read
+[2026-04-12 16:25:38] [TriageAgent] TOOL=call_llm ARGS=triage_prompt RESULT=response received
+[2026-04-12 16:25:38] [TriageAgent] Severity=high Components=['Checkout functionality', 'Discount code validation']
+[2026-04-12 16:25:38] [LogAnalystAgent] Starting log analysis
+[2026-04-12 16:25:38] [LogAnalystAgent] TOOL=read_file ARGS=inputs/app.log RESULT=974 chars read
+[2026-04-12 16:25:38] [LogAnalystAgent] TOOL=extract_stack_traces ARGS=log_text RESULT=2 traces found
+[2026-04-12 16:25:38] [LogAnalystAgent] TOOL=extract_error_lines ARGS=log_text RESULT=4 error lines
+[2026-04-12 16:25:38] [LogAnalystAgent] TOOL=extract_warning_lines ARGS=log_text RESULT=1 warning lines
+[2026-04-12 16:25:38] [LogAnalystAgent] TOOL=grep_pattern ARGS=AttributeError RESULT=5 hits
+[2026-04-12 16:25:38] [LogAnalystAgent] TOOL=grep_pattern ARGS=deploy/version RESULT=1 hits
+[2026-04-12 16:25:39] [LogAnalystAgent] TOOL=call_llm ARGS=log_analysis_prompt RESULT=response received
+[2026-04-12 16:25:39] [LogAnalystAgent] Found 2 traces, 2 key evidence lines
+[2026-04-12 16:25:39] [ContextBuilder] Building source code context
+[2026-04-12 16:25:39] [ContextBuilder] TOOL=read_file ARGS=inputs/payment_processor.py RESULT=729 chars read
+[2026-04-12 16:25:39] [ContextBuilder] TOOL=grep_pattern ARGS=discount RESULT=8 references
+[2026-04-12 16:25:39] [ContextBuilder] TOOL=grep_pattern ARGS=None/.get( RESULT=2 references
+[2026-04-12 16:26:08] [ContextBuilder] TOOL=call_llm ARGS=context_prompt RESULT=response received
+[2026-04-12 16:45:25] [Orchestrator] Pipeline started
+[2026-04-12 16:45:25] [TriageAgent] Starting triage of bug report
+[2026-04-12 16:45:25] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=904 chars read
+[2026-04-12 16:45:26] [TriageAgent] TOOL=call_llm ARGS=triage_prompt RESULT=response received
+[2026-04-12 16:45:26] [TriageAgent] Severity=high Components=['checkout process', 'discount code validation logic']
+[2026-04-12 16:45:26] [LogAnalystAgent] Starting log analysis
+[2026-04-12 16:45:26] [LogAnalystAgent] TOOL=read_file ARGS=inputs/app.log RESULT=974 chars read
+[2026-04-12 16:45:26] [LogAnalystAgent] TOOL=extract_stack_traces ARGS=log_text RESULT=2 traces found
+[2026-04-12 16:45:26] [LogAnalystAgent] TOOL=extract_error_lines ARGS=log_text RESULT=4 error lines
+[2026-04-12 16:45:26] [LogAnalystAgent] TOOL=extract_warning_lines ARGS=log_text RESULT=1 warning lines
+[2026-04-12 16:45:26] [LogAnalystAgent] TOOL=grep_pattern ARGS=AttributeError RESULT=5 hits
+[2026-04-12 16:45:26] [LogAnalystAgent] TOOL=grep_pattern ARGS=deploy/version RESULT=1 hits
+[2026-04-12 16:45:27] [LogAnalystAgent] TOOL=call_llm ARGS=log_analysis_prompt RESULT=response received
+[2026-04-12 16:45:27] [LogAnalystAgent] Found 2 traces, 3 key evidence lines
+[2026-04-12 16:45:27] [ContextBuilder] Building source code context
+[2026-04-12 16:45:27] [ContextBuilder] TOOL=read_file ARGS=inputs/payment_processor.py RESULT=729 chars read
+[2026-04-12 16:45:27] [ContextBuilder] TOOL=grep_pattern ARGS=discount RESULT=8 references
+[2026-04-12 16:45:27] [ContextBuilder] TOOL=grep_pattern ARGS=None/.get( RESULT=2 references
+[2026-04-12 16:45:58] [ContextBuilder] TOOL=call_llm ARGS=context_prompt RESULT=response received
+[2026-04-12 16:45:58] [ContextBuilder] Functions at risk: ['apply_discount', 'process_checkout']
+[2026-04-12 16:45:58] [HypothesisRanker] Ranking hypotheses against evidence
+[2026-04-12 16:46:29] [HypothesisRanker] TOOL=call_llm ARGS=ranking_prompt RESULT=response received
+[2026-04-12 16:46:29] [HypothesisRanker] Selected hypothesis=H1 likelihood=high
+[2026-04-12 16:46:29] [ReproductionAgent] Generating reproduction script from inferred evidence
+[2026-04-12 16:46:29] [ReproductionAgent] TOOL=call_llm ARGS=repro_prompt RESULT=initial script generated
+[2026-04-12 16:46:29] [ReproductionAgent] TOOL=write_file ARGS=outputs/repro_test.py RESULT=written
+[2026-04-12 16:46:30] [ReproductionAgent] TOOL=run_script ARGS=outputs/repro_test.py RESULT=rc=1 stderr=E
+======================================================================
+ERROR: 
+[2026-04-12 16:46:30] [ReproductionAgent] Reproduced after 1 attempt(s)
+[2026-04-12 16:46:30] [Graph] Repro succeeded, routing to fix_planner
+[2026-04-12 16:46:30] [FixPlannerAgent] Generating root cause and patch plan
+[2026-04-12 16:47:00] [FixPlannerAgent] TOOL=call_llm ARGS=fix_plan_prompt RESULT=response received
+[2026-04-12 16:47:00] [FixPlannerAgent] Root cause confidence=high files=['inputs/payment_processor.py']
+[2026-04-12 16:47:00] [CriticAgent] Reviewing fix plan and reproduction result
+[2026-04-12 16:47:02] [CriticAgent] TOOL=call_llm ARGS=critic_prompt RESULT=response received
+[2026-04-12 16:47:02] [CriticAgent] Verdict=approved_with_concerns
+[2026-04-12 16:47:02] [Orchestrator] Final report written to outputs/final_report.json
+[2026-04-12 16:55:50] [Orchestrator] Pipeline started
+[2026-04-12 16:55:50] [TriageAgent] Starting triage of bug report
+[2026-04-12 16:55:50] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=904 chars read
+[2026-04-12 16:55:51] [TriageAgent] TOOL=call_llm ARGS=triage_prompt RESULT=response received
+[2026-04-12 16:56:02] [Orchestrator] Pipeline started
+[2026-04-12 16:56:02] [TriageAgent] Starting triage of bug report
+[2026-04-12 16:56:02] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=904 chars read
+[2026-04-12 16:56:03] [TriageAgent] TOOL=call_llm ARGS=triage_prompt RESULT=response received
+[2026-04-12 16:56:03] [TriageAgent] Severity=critical Components=['payment_gateway', 'database_layer']
+[2026-04-12 16:56:03] [LogAnalystAgent] Starting log analysis
+[2026-04-12 16:56:03] [LogAnalystAgent] TOOL=read_file ARGS=inputs/app.log RESULT=974 chars read
+[2026-04-12 16:56:03] [LogAnalystAgent] TOOL=extract_stack_traces ARGS=log_text RESULT=2 traces found
+[2026-04-12 16:56:04] [LogAnalystAgent] TOOL=extract_error_lines ARGS=log_text RESULT=4 error lines
+[2026-04-12 16:56:04] [LogAnalystAgent] TOOL=extract_warning_lines ARGS=log_text RESULT=1 warning lines
+[2026-04-12 16:56:04] [LogAnalystAgent] TOOL=grep_pattern ARGS=AttributeError RESULT=5 hits
+[2026-04-12 16:56:04] [LogAnalystAgent] TOOL=grep_pattern ARGS=deploy/version RESULT=1 hits
+[2026-04-12 16:56:04] [LogAnalystAgent] TOOL=call_llm ARGS=log_analysis_prompt RESULT=response received
+[2026-04-12 16:56:04] [LogAnalystAgent] Found 1 traces, 3 key evidence lines
+[2026-04-12 16:56:04] [ContextBuilder] Building source code context
+[2026-04-12 16:56:04] [ContextBuilder] TOOL=read_file ARGS=inputs/payment_processor.py RESULT=729 chars read
+[2026-04-12 16:56:04] [ContextBuilder] TOOL=grep_pattern ARGS=discount RESULT=8 references
+[2026-04-12 16:56:04] [ContextBuilder] TOOL=grep_pattern ARGS=None/.get( RESULT=2 references
+[2026-04-12 16:56:13] [ContextBuilder] TOOL=call_llm ARGS=context_prompt RESULT=response received
+[2026-04-12 16:56:13] [ContextBuilder] Functions at risk: ['apply_discount', 'process_checkout']
+[2026-04-12 16:56:13] [HypothesisRanker] Ranking hypotheses against evidence
+[2026-04-12 16:56:24] [HypothesisRanker] TOOL=call_llm ARGS=ranking_prompt RESULT=response received
+[2026-04-12 17:17:06] [Orchestrator] Pipeline started
+[2026-04-12 17:17:06] [TriageAgent] Starting triage of bug report
+[2026-04-12 17:17:06] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=904 chars read
+[2026-04-12 17:17:07] [TriageAgent] TOOL=call_llm ARGS=triage_prompt RESULT=response received
+[2026-04-12 17:17:07] [TriageAgent] Severity=high Components=['checkout page', 'discount code validation']
+[2026-04-12 17:17:07] [LogAnalystAgent] Starting log analysis
+[2026-04-12 17:17:07] [LogAnalystAgent] TOOL=read_file ARGS=inputs/app.log RESULT=974 chars read
+[2026-04-12 17:17:07] [LogAnalystAgent] TOOL=extract_stack_traces ARGS=log_text RESULT=2 traces found
+[2026-04-12 17:17:07] [LogAnalystAgent] TOOL=extract_error_lines ARGS=log_text RESULT=4 error lines
+[2026-04-12 17:17:07] [LogAnalystAgent] TOOL=extract_warning_lines ARGS=log_text RESULT=1 warning lines
+[2026-04-12 17:17:07] [LogAnalystAgent] TOOL=grep_pattern ARGS=AttributeError RESULT=5 hits
+[2026-04-12 17:17:07] [LogAnalystAgent] TOOL=grep_pattern ARGS=deploy/version RESULT=1 hits
+[2026-04-12 17:17:09] [LogAnalystAgent] TOOL=call_llm ARGS=log_analysis_prompt RESULT=response received
+[2026-04-12 17:17:09] [LogAnalystAgent] Found 2 traces, 3 key evidence lines
+[2026-04-12 17:17:09] [ContextBuilder] Building source code context
+[2026-04-12 17:17:09] [ContextBuilder] TOOL=read_file ARGS=inputs/payment_processor.py RESULT=729 chars read
+[2026-04-12 17:17:09] [ContextBuilder] TOOL=grep_pattern ARGS=discount RESULT=8 references
+[2026-04-12 17:17:09] [ContextBuilder] TOOL=grep_pattern ARGS=None/.get( RESULT=2 references
+[2026-04-12 17:17:40] [ContextBuilder] TOOL=call_llm ARGS=context_prompt RESULT=response received
+[2026-04-12 17:17:40] [ContextBuilder] Functions at risk: ['apply_discount', 'process_checkout']
+[2026-04-12 17:17:40] [HypothesisRanker] Ranking hypotheses against evidence
+[2026-04-12 17:17:53] [HypothesisRanker] TOOL=call_llm ARGS=ranking_prompt RESULT=response received
+[2026-04-12 17:17:53] [HypothesisRanker] Selected hypothesis=H1 likelihood=high
+[2026-04-12 17:17:53] [ReproductionAgent] Generating reproduction script from inferred evidence
+[2026-04-12 17:18:06] [ReproductionAgent] TOOL=call_llm ARGS=repro_prompt RESULT=initial script generated
+[2026-04-12 17:18:06] [ReproductionAgent] TOOL=write_file ARGS=outputs/repro_test.py RESULT=written
+[2026-04-12 17:18:06] [ReproductionAgent] TOOL=run_script ARGS=outputs/repro_test.py RESULT=rc=1 stderr=Traceback (most recent call last):
+  File "C:\Users\rajan\Downloads\Assignment -
+[2026-04-12 17:18:06] [ReproductionAgent] Reproduced after 1 attempt(s)
+[2026-04-12 17:18:06] [Graph] Repro succeeded, routing to fix_planner
+[2026-04-12 17:18:06] [FixPlannerAgent] Generating root cause and patch plan
+[2026-04-12 17:18:27] [FixPlannerAgent] TOOL=call_llm ARGS=fix_plan_prompt RESULT=response received
+[2026-04-12 17:23:42] [Orchestrator] Pipeline started
+[2026-04-12 17:23:42] [TriageAgent] Starting triage of bug report
+[2026-04-12 17:23:42] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=852 chars read
+[2026-04-12 17:23:43] [TriageAgent] TOOL=call_llm ARGS=triage_prompt RESULT=response received
+[2026-04-12 17:23:43] [TriageAgent] Severity=high Components=['session_validation', 'checkout_processor']
+[2026-04-12 17:23:43] [LogAnalystAgent] Starting log analysis
+[2026-04-12 17:23:43] [LogAnalystAgent] TOOL=read_file ARGS=inputs/app.log RESULT=1185 chars read
+[2026-04-12 17:23:43] [LogAnalystAgent] TOOL=extract_stack_traces ARGS=log_text RESULT=2 traces found
+[2026-04-12 17:23:43] [LogAnalystAgent] TOOL=extract_error_lines ARGS=log_text RESULT=4 error lines
+[2026-04-12 17:23:43] [LogAnalystAgent] TOOL=extract_warning_lines ARGS=log_text RESULT=1 warning lines
+[2026-04-12 17:23:43] [LogAnalystAgent] TOOL=grep_pattern ARGS=AttributeError RESULT=0 hits
+[2026-04-12 17:23:43] [LogAnalystAgent] TOOL=grep_pattern ARGS=deploy/version RESULT=1 hits
+[2026-04-12 17:23:43] [LogAnalystAgent] TOOL=call_llm ARGS=log_analysis_prompt RESULT=response received
+[2026-04-12 17:23:43] [LogAnalystAgent] Found 2 traces, 3 key evidence lines
+[2026-04-12 17:23:43] [ContextBuilder] Building source code context
+[2026-04-12 17:23:43] [ContextBuilder] TOOL=read_file ARGS=inputs/payment_processor.py RESULT=941 chars read
+[2026-04-12 17:23:43] [ContextBuilder] TOOL=grep_pattern ARGS=discount RESULT=11 references
+[2026-04-12 17:23:43] [ContextBuilder] TOOL=grep_pattern ARGS=None/.get( RESULT=2 references
+[2026-04-12 17:23:44] [ContextBuilder] TOOL=call_llm ARGS=context_prompt RESULT=response received
+[2026-04-12 17:23:44] [ContextBuilder] Functions at risk: ['apply_discount', 'process_checkout']
+[2026-04-12 17:23:44] [HypothesisRanker] Ranking hypotheses against evidence
+[2026-04-12 17:23:53] [HypothesisRanker] TOOL=call_llm ARGS=ranking_prompt RESULT=response received
+[2026-04-12 17:23:53] [HypothesisRanker] Selected hypothesis=H1 likelihood=high
+[2026-04-12 17:23:53] [ReproductionAgent] Generating reproduction script from inferred evidence
+[2026-04-12 17:24:24] [ReproductionAgent] TOOL=call_llm ARGS=repro_prompt RESULT=initial script generated
+[2026-04-12 17:24:24] [ReproductionAgent] TOOL=write_file ARGS=outputs/repro_test.py RESULT=written
+[2026-04-12 17:24:25] [ReproductionAgent] TOOL=run_script ARGS=outputs/repro_test.py RESULT=rc=1 stderr=
+[2026-04-12 17:24:25] [ReproductionAgent] Reproduced after 1 attempt(s)
+[2026-04-12 17:24:25] [Graph] Repro succeeded, routing to fix_planner
+[2026-04-12 17:24:25] [FixPlannerAgent] Generating root cause and patch plan
+[2026-04-12 17:24:26] [FixPlannerAgent] TOOL=call_llm ARGS=fix_plan_prompt RESULT=response received
+[2026-04-12 17:25:27] [Orchestrator] Pipeline started
+[2026-04-12 17:25:27] [TriageAgent] Starting triage of bug report
+[2026-04-12 17:25:27] [TriageAgent] TOOL=read_file ARGS=inputs/bug_report.md RESULT=852 chars read
+[2026-04-12 17:25:27] [TriageAgent] TOOL=call_llm ARGS=triage_prompt RESULT=response received
+[2026-04-12 17:25:27] [TriageAgent] Severity=high Components=['session processor', 'checkout module']
+[2026-04-12 17:25:27] [LogAnalystAgent] Starting log analysis
+[2026-04-12 17:25:27] [LogAnalystAgent] TOOL=read_file ARGS=inputs/app.log RESULT=1185 chars read
+[2026-04-12 17:25:27] [LogAnalystAgent] TOOL=extract_stack_traces ARGS=log_text RESULT=2 traces found
+[2026-04-12 17:25:27] [LogAnalystAgent] TOOL=extract_error_lines ARGS=log_text RESULT=4 error lines
+[2026-04-12 17:25:27] [LogAnalystAgent] TOOL=extract_warning_lines ARGS=log_text RESULT=1 warning lines
+[2026-04-12 17:25:27] [LogAnalystAgent] TOOL=grep_pattern ARGS=AttributeError RESULT=0 hits
+[2026-04-12 17:25:27] [LogAnalystAgent] TOOL=grep_pattern ARGS=deploy/version RESULT=1 hits
+[2026-04-12 17:25:28] [LogAnalystAgent] TOOL=call_llm ARGS=log_analysis_prompt RESULT=response received
+[2026-04-12 17:25:28] [LogAnalystAgent] Found 2 traces, 4 key evidence lines
+[2026-04-12 17:25:28] [ContextBuilder] Building source code context
+[2026-04-12 17:25:28] [ContextBuilder] TOOL=read_file ARGS=inputs/payment_processor.py RESULT=941 chars read
+[2026-04-12 17:25:28] [ContextBuilder] TOOL=grep_pattern ARGS=discount RESULT=11 references
+[2026-04-12 17:25:28] [ContextBuilder] TOOL=grep_pattern ARGS=None/.get( RESULT=2 references
+[2026-04-12 17:25:31] [ContextBuilder] TOOL=call_llm ARGS=context_prompt RESULT=response received
+[2026-04-12 17:25:31] [ContextBuilder] Functions at risk: ['process_checkout', 'apply_discount']
+[2026-04-12 17:25:31] [HypothesisRanker] Ranking hypotheses against evidence
+[2026-04-12 17:25:44] [HypothesisRanker] TOOL=call_llm ARGS=ranking_prompt RESULT=response received
+[2026-04-12 17:25:44] [HypothesisRanker] Selected hypothesis=H1 likelihood=high
+[2026-04-12 17:25:44] [ReproductionAgent] Generating reproduction script from inferred evidence
+[2026-04-12 17:26:00] [ReproductionAgent] TOOL=call_llm ARGS=repro_prompt RESULT=initial script generated
+[2026-04-12 17:26:00] [ReproductionAgent] TOOL=write_file ARGS=outputs/repro_test.py RESULT=written
+[2026-04-12 17:26:00] [ReproductionAgent] TOOL=run_script ARGS=outputs/repro_test.py RESULT=rc=1 stderr=
+[2026-04-12 17:26:00] [ReproductionAgent] Reproduced after 1 attempt(s)
+[2026-04-12 17:26:00] [Graph] Repro succeeded, routing to fix_planner
+[2026-04-12 17:26:00] [FixPlannerAgent] Generating root cause and patch plan
+[2026-04-12 17:26:20] [FixPlannerAgent] TOOL=call_llm ARGS=fix_plan_prompt RESULT=response received
+[2026-04-12 17:26:20] [FixPlannerAgent] Root cause confidence=high files=['payment_processor.py']
+[2026-04-12 17:26:20] [CriticAgent] Reviewing fix plan and reproduction result
+[2026-04-12 17:26:40] [CriticAgent] TOOL=call_llm ARGS=critic_prompt RESULT=response received
+[2026-04-12 17:26:40] [CriticAgent] Verdict=approved_with_concerns
+[2026-04-12 17:26:40] [Orchestrator] Final report written to outputs/final_report.json
