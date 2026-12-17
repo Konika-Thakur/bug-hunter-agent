@@ -1,11 +1,14 @@
 # Bug Hunter
 
-A multi-agent system that automatically triages, reproduces, and generates fix plans for software bugs.
+Give it a bug report, a log and the source file. Seven agents work through them in turn and return the likely cause, a script that reproduces the bug and a reviewed fix.
+
+Built with LangGraph and Llama 3.1 on Groq.
 
 ## Pipeline
 
-```
-triage -> log_analyst -> context_builder -> hypothesis_ranker -> reproduction -> fix_planner -> critic
+```mermaid
+flowchart LR
+    t[Triage] --> l[Read logs] --> c[Map the code] --> h[Rank causes] --> r[Reproduce] --> f[Plan the fix] --> k[Criticise]
 ```
 
 | Agent | Role |
@@ -22,7 +25,7 @@ triage -> log_analyst -> context_builder -> hypothesis_ranker -> reproduction ->
 
 ```bash
 pip install -r requirements.txt
-export ANTHROPIC_API_KEY=your_key_here
+echo "GROQ_API_KEY=your_key" > .env
 ```
 
 ## Inputs
@@ -74,5 +77,3 @@ python main.py
 │   └── payment_processor.py
 └── outputs/
 ```
-
-Place your "GROQ_API_KEY" in .env
